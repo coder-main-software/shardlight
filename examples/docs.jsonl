@@ -1,0 +1,5 @@
+{"id":"1","title":"Concurrency in Go","body":"Goroutines and channels are the core of the Go concurrency model and suit distributed search services.","tags":["go","concurrency"],"author":"alice","views":1200}
+{"id":"2","title":"Distributed Search Engine Internals","body":"Inverted indexes, sharding, replication and relevance ranking are the foundations. BM25 is a common scoring function.","tags":["search","distributed"],"author":"bob","views":3400}
+{"id":"3","title":"Inverted Index Internals","body":"An inverted index maps each term to a postings list. Block-Max WAND skips documents that cannot rank.","tags":["search"],"author":"alice","views":800}
+{"id":"4","title":"Distributed Systems Primer","body":"Sharding and replication keep distributed systems scalable. Searching across shards needs global statistics.","tags":["distributed"],"author":"carol","views":2100}
+{"id":"5","title":"Tokenization Survey","body":"Stemming, stopwords and n-grams decide what a user can find.","tags":["search","nlp"],"author":"bob","views":560}

@@ -1,0 +1,13 @@
+{
+  "fields": [
+    {"name": "title", "type": "text", "boost": 2},
+    {"name": "body", "type": "text", "boost": 1},
+    {"name": "tags", "type": "keyword"},
+    {"name": "author", "type": "keyword"},
+    {"name": "views", "type": "numeric"}
+  ],
+  "synonyms": {
+    "golang": ["go"],
+    "ranking": ["scoring"]
+  }
+}

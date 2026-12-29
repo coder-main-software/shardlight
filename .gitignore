@@ -1,0 +1,7 @@
+/shardlight
+/shardlight.exe
+/bin/
+/data/
+/web/
+*.test
+*.out
